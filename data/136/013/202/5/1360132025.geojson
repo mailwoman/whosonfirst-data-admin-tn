@@ -26,6 +26,12 @@
     "lbl:bbox":"10.83,33.73,10.87,33.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121496008710: \"825ed4e0-aaca-4ee1-b6b2-990aa8137fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2464540
+        "gn:id":2464540,
+        "ovtr:id":"825ed4e0-aaca-4ee1-b6b2-990aa8137fd9"
     },
     "wof:country":"TN",
     "wof:geomhash":"9819a82bb5479ce98e0feae40ecdbc38",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360132025,
-    "wof:lastmodified":1566667290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tilioune",
     "wof:parent_id":1108757515,
     "wof:placetype":"locality",

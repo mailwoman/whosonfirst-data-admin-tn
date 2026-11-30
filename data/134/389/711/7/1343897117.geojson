@@ -27,6 +27,12 @@
     "lbl:bbox":"9.93722,36.23667,9.97722,36.27667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801999728343: \"6888ac4c-ab5f-4a46-8957-081fa94b7fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2471604
+        "gn:id":2471604,
+        "ovtr:id":"6888ac4c-ab5f-4a46-8957-081fa94b7fd9"
     },
     "wof:country":"TN",
     "wof:geomhash":"6119a9b9e3167319a5330fa7ca8cf15a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343897117,
-    "wof:lastmodified":1566667155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Ben Saidane",
     "wof:parent_id":1108757759,
     "wof:placetype":"locality",

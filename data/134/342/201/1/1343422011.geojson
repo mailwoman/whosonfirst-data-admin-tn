@@ -26,6 +26,12 @@
     "lbl:bbox":"9.90382,33.59563,9.94382,33.63563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750833528914: \"5c4191b3-49da-43d1-8dd0-4f5990e15248\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2471969
+        "gn:id":2471969,
+        "ovtr:id":"5c4191b3-49da-43d1-8dd0-4f5990e15248"
     },
     "wof:country":"TN",
     "wof:geomhash":"a6d98e7c36f0f8c026b3007e12e4c991",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343422011,
-    "wof:lastmodified":1566667155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bou Cebah",
     "wof:parent_id":1108757323,
     "wof:placetype":"locality",

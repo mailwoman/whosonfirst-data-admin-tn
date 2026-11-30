@@ -27,6 +27,12 @@
     "lbl:bbox":"10.81167,34.92833,10.85167,34.96833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716979441597: \"4d66f240-a256-4111-85d4-f78a99d5664f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2590146
+        "gn:id":2590146,
+        "ovtr:id":"4d66f240-a256-4111-85d4-f78a99d5664f"
     },
     "wof:country":"TN",
     "wof:geomhash":"eb69949ddd34358167deb8e064ce807b",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209374507,
-    "wof:lastmodified":1566667206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Oulad el Haj Salah",
     "wof:parent_id":85632703,
     "wof:placetype":"locality",

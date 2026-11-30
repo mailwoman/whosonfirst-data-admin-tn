@@ -26,6 +26,12 @@
     "lbl:bbox":"8.13758,33.9727,8.17758,34.0127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8385413571606: \"ec57d7fa-c76d-45c1-8c2a-a7e5d37db031\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2473354
+        "gn:id":2473354,
+        "ovtr:id":"ec57d7fa-c76d-45c1-8c2a-a7e5d37db031"
     },
     "wof:country":"TN",
     "wof:geomhash":"2718f579ad3ca7fdb904756b0343d77d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276916065,
-    "wof:lastmodified":1566667201,
+    "wof:lastmodified":1796066469,
     "wof:name":"En Nemlet",
     "wof:parent_id":1108757735,
     "wof:placetype":"locality",

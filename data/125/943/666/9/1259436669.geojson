@@ -26,6 +26,12 @@
     "lbl:bbox":"10.77609,33.01273,10.81609,33.05273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072928594422: \"9dfd3c06-a737-4459-894c-f6e8347c77df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2469746
+        "gn:id":2469746,
+        "ovtr:id":"9dfd3c06-a737-4459-894c-f6e8347c77df"
     },
     "wof:country":"TN",
     "wof:geomhash":"e00518ef7ef7bff3365fe06264852ee1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259436669,
-    "wof:lastmodified":1566667361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirchaou",
     "wof:parent_id":1108757729,
     "wof:placetype":"locality",

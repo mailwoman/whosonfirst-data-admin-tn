@@ -26,6 +26,12 @@
     "lbl:bbox":"9.59858,33.86113,9.63858,33.90113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555860234921: \"150c904e-d47e-470b-b0aa-31347c63ee7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2472426
+        "gn:id":2472426,
+        "ovtr:id":"150c904e-d47e-470b-b0aa-31347c63ee7b"
     },
     "wof:country":"TN",
     "wof:geomhash":"f97627dba061096cc5b6980698dae080",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277137965,
-    "wof:lastmodified":1566667192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bin Rhilouf",
     "wof:parent_id":1108757307,
     "wof:placetype":"locality",

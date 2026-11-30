@@ -27,6 +27,12 @@
     "lbl:bbox":"10.18944,36.74806,10.22944,36.78806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118973665923: \"19321dcf-74ec-4b2a-9428-54b3107587e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2465772
+        "gn:id":2465772,
+        "ovtr:id":"19321dcf-74ec-4b2a-9428-54b3107587e7"
     },
     "wof:country":"TN",
     "wof:geomhash":"b4d813f3770c6bb23bbca27ff6fb148f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260132781,
-    "wof:lastmodified":1566667229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fath Allah",
     "wof:parent_id":1108757755,
     "wof:placetype":"locality",

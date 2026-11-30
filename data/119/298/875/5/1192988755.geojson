@@ -27,6 +27,12 @@
     "lbl:bbox":"11.03,35.49667,11.07,35.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571984366664: \"0f09d5ef-b4c2-4632-872c-6c1ed9fe8ba6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2473271
+        "gn:id":2473271,
+        "ovtr:id":"0f09d5ef-b4c2-4632-872c-6c1ed9fe8ba6"
     },
     "wof:country":"TN",
     "wof:geomhash":"d2b519d95a7d369c5c4f419c849a577b",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1192988755,
-    "wof:lastmodified":1566667225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ar Raml",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

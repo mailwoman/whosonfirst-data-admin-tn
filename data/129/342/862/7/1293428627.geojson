@@ -26,6 +26,12 @@
     "lbl:bbox":"10.06998,36.40148,10.10998,36.44148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356576400586: \"dba7f6ee-1803-4412-953f-6633defc2a74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2468685
+        "gn:id":2468685,
+        "ovtr:id":"dba7f6ee-1803-4412-953f-6633defc2a74"
     },
     "wof:country":"TN",
     "wof:geomhash":"0fb60e89248e42d2772fc7cc8556b15b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293428627,
-    "wof:lastmodified":1566667180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moghrane",
     "wof:parent_id":1108757767,
     "wof:placetype":"locality",

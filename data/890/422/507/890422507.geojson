@@ -16,6 +16,12 @@
     "lbl:bbox":"10.09829,37.0429,10.13829,37.0829",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960274314236: \"f182bcd1-6bd2-44b9-a46a-961d14e1b3cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":10.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":2468329,
         "gp:id":1442492,
+        "ovtr:id":"f182bcd1-6bd2-44b9-a46a-961d14e1b3cb",
         "qs_pg:id":574186
     },
     "wof:country":"TN",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":890422507,
-    "wof:lastmodified":1566667324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qal\u2018at al Andalus",
     "wof:parent_id":1108757239,
     "wof:placetype":"locality",

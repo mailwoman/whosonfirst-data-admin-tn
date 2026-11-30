@@ -26,6 +26,12 @@
     "lbl:bbox":"10.54667,32.83,10.58667,32.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806335400412: \"179a6090-774d-49a6-941b-89fb0d9233ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2472723
+        "gn:id":2472723,
+        "ovtr:id":"179a6090-774d-49a6-941b-89fb0d9233ae"
     },
     "wof:country":"TN",
     "wof:geomhash":"bec7deb69e10aaed26604fa188653dba",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293015193,
-    "wof:lastmodified":1566667168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beni-Khezer",
     "wof:parent_id":1108757731,
     "wof:placetype":"locality",

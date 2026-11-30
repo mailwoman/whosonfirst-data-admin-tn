@@ -26,6 +26,12 @@
     "lbl:bbox":"10.08,33.49667,10.12,33.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048785235628: \"54ec3e23-6a33-4f1f-9859-27400103b830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2473609
+        "gn:id":2473609,
+        "ovtr:id":"54ec3e23-6a33-4f1f-9859-27400103b830"
     },
     "wof:country":"TN",
     "wof:geomhash":"ac88489d48de7e3474f8d0a2f1c8f7d2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344107685,
-    "wof:lastmodified":1566667153,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Krerba",
     "wof:parent_id":1108757323,
     "wof:placetype":"locality",

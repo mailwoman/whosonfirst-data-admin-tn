@@ -26,6 +26,12 @@
     "lbl:bbox":"9.96338,36.81584,10.00338,36.85584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583303551591: \"e371b936-4e91-4724-9112-d049ee786b67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11203915
+        "gn:id":11203915,
+        "ovtr:id":"e371b936-4e91-4724-9112-d049ee786b67"
     },
     "wof:country":"TN",
     "wof:geomhash":"b01c6b06ed4f8d39b1e69a43af321b65",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242825807,
-    "wof:lastmodified":1566667346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erriadh",
     "wof:parent_id":1108757505,
     "wof:placetype":"locality",

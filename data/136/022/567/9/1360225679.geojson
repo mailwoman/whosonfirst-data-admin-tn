@@ -26,6 +26,12 @@
     "lbl:bbox":"10.51216,32.82132,10.55216,32.86132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645475133486: \"c85a0a24-ba03-4aac-a4ae-a472fcb3175b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2468098
+        "gn:id":2468098,
+        "ovtr:id":"c85a0a24-ba03-4aac-a4ae-a472fcb3175b"
     },
     "wof:country":"TN",
     "wof:geomhash":"40e62755f7fef8d3f0571889215c48a5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360225679,
-    "wof:lastmodified":1566667290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ksar Maned",
     "wof:parent_id":1108757731,
     "wof:placetype":"locality",

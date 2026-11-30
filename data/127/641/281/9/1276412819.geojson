@@ -26,6 +26,12 @@
     "lbl:bbox":"10.67738,35.65699,10.71738,35.69699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821017647861: \"02064b1a-e143-45e9-b7cb-e7ec7f947034\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2465844
+        "gn:id":2465844,
+        "ovtr:id":"02064b1a-e143-45e9-b7cb-e7ec7f947034"
     },
     "wof:country":"TN",
     "wof:geomhash":"d26efc9f9f48a29d454f698bfc13507a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276412819,
-    "wof:lastmodified":1566667196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Bou Atsmane",
     "wof:parent_id":1108757549,
     "wof:placetype":"locality",

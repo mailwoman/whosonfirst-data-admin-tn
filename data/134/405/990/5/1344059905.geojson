@@ -26,6 +26,12 @@
     "lbl:bbox":"8.40936,35.14896,8.44936,35.18896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429427883194: \"129986c8-69c5-4950-a0f9-8883650378ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2471947
+        "gn:id":2471947,
+        "ovtr:id":"129986c8-69c5-4950-a0f9-8883650378ec"
     },
     "wof:country":"TN",
     "wof:geomhash":"99116dbeb434bfe3b50c72270e47686f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344059905,
-    "wof:lastmodified":1566667153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bou Chebka",
     "wof:parent_id":1108757407,
     "wof:placetype":"locality",

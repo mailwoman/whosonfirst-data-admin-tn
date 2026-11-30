@@ -26,6 +26,12 @@
     "lbl:bbox":"9.67181,37.29959,9.71181,37.33959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263335069421: \"03d1e056-d3ca-4fb5-9f7b-5c347ff7c712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2471542
+        "gn:id":2471542,
+        "ovtr:id":"03d1e056-d3ca-4fb5-9f7b-5c347ff7c712"
     },
     "wof:country":"TN",
     "wof:geomhash":"c98d4b9cd354819e54084c48daa37808",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310567515,
-    "wof:lastmodified":1566667287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar el Mnara",
     "wof:parent_id":1108757275,
     "wof:placetype":"locality",

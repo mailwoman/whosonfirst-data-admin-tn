@@ -26,6 +26,12 @@
     "lbl:bbox":"11.22125,34.69962,11.26125,34.73962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8130965119063: \"b3611c4c-e0ef-425c-8476-2199ddadb270\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2473899
+        "gn:id":2473899,
+        "ovtr:id":"b3611c4c-e0ef-425c-8476-2199ddadb270"
     },
     "wof:country":"TN",
     "wof:geomhash":"45becf5b1abc51478accf946e643bd30",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276491259,
-    "wof:lastmodified":1566667194,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Abassia",
     "wof:parent_id":1108757617,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"8.4992,36.48328,8.5392,36.52328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994102668209: \"93038bd2-2ab9-41dd-8dea-6aeab486d10e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2471551
+        "gn:id":2471551,
+        "ovtr:id":"93038bd2-2ab9-41dd-8dea-6aeab486d10e"
     },
     "wof:country":"TN",
     "wof:geomhash":"65b312d8779947ebdb395dd8bb207a04",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243551995,
-    "wof:lastmodified":1566667333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ali Ben ez Zine",
     "wof:parent_id":1108757371,
     "wof:placetype":"locality",

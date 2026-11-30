@@ -26,6 +26,12 @@
     "lbl:bbox":"9.54735,36.66269,9.58735,36.70269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802694155097: \"d4fe414c-d6ed-4a1f-a1e4-3f467b77bd8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2466255
+        "gn:id":2466255,
+        "ovtr:id":"d4fe414c-d6ed-4a1f-a1e4-3f467b77bd8e"
     },
     "wof:country":"TN",
     "wof:geomhash":"106e7891b96ce9717a1cfb4bf4875be3",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209232679,
-    "wof:lastmodified":1566667208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Nasseur",
     "wof:parent_id":85632703,
     "wof:placetype":"locality",

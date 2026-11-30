@@ -27,6 +27,12 @@
     "lbl:bbox":"10.99944,35.55361,11.03944,35.59361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016231187132: \"d5d54505-7cd4-4a5b-963c-49f0047bf694\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2470998
+        "gn:id":2470998,
+        "ovtr:id":"d5d54505-7cd4-4a5b-963c-49f0047bf694"
     },
     "wof:country":"TN",
     "wof:geomhash":"06bfd4b86718ce892020f6fbe4a92469",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226628429,
-    "wof:lastmodified":1566667378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghar el Fabs",
     "wof:parent_id":1108757531,
     "wof:placetype":"locality",

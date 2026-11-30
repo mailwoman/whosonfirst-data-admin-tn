@@ -26,6 +26,12 @@
     "lbl:bbox":"10.79642,36.70426,10.83642,36.74426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517581031553: \"a313613f-c266-4e84-9eac-e715149b8117\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2464276
+        "gn:id":2464276,
+        "ovtr:id":"a313613f-c266-4e84-9eac-e715149b8117"
     },
     "wof:country":"TN",
     "wof:geomhash":"5a49c426776883085489be6626599989",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310015739,
-    "wof:lastmodified":1566667280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oum Dhouil",
     "wof:parent_id":1108757571,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"9.17952,36.6039,9.21952,36.6439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963655238423: \"b1b40be9-4e17-48f3-b739-d5d54f1e1bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2469101
+        "gn:id":2469101,
+        "ovtr:id":"b1b40be9-4e17-48f3-b739-d5d54f1e1bca"
     },
     "wof:country":"TN",
     "wof:geomhash":"96bf8238629c63a8a2260e7d153928a5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276247155,
-    "wof:lastmodified":1566667195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mastouta",
     "wof:parent_id":1108757255,
     "wof:placetype":"locality",
